@@ -1,0 +1,7 @@
+# Ignorar dependências
+node_modules/
+backend/node_modules/
+
+# Arquivos temporários
+.env
+.DS_Store
